@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Lab 4 - Terraform Deployment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>AWS Lab 4</h1>
+        <h2>Infrastructure Deployed with Terraform</h2>
+
+        <p class="status">Deployment Successful</p>
+
+        <h3>Project Details</h3>
+        <ul>
+            <li>Storage: Amazon S3</li>
+            <li>Bucket: Private with Block Public Access</li>
+            <li>Versioning: Enabled</li>
+            <li>Encryption: SSE-S3</li>
+            <li>Content Delivery: Amazon CloudFront</li>
+            <li>Origin Access: CloudFront OAC</li>
+            <li>Lifecycle: Configured for uploads/</li>
+        </ul>
+
+        <p>
+            This website is stored in a private S3 bucket
+            and delivered through Amazon CloudFront.
+        </p>
+
+        <footer>
+            AWS Solutions Architecture | Lab 4
+            <br>
+            Provisioned using Terraform
+        </footer>
+    </main>
+</body>
+</html>

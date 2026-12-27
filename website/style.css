@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #101b3d, #35246b, #075985);
+    min-height: 100vh;
+    padding: 45px 20px;
+    color: #172554;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    background: #ffffff;
+    padding: 45px;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    border-top: 7px solid #8b5cf6;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    background: linear-gradient(90deg, #ff9900, #ef4444, #8b5cf6, #2563eb);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+h2 {
+    color: #263b75;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.status {
+    display: inline-block;
+    background: #dcfce7;
+    color: #15803d;
+    border: 1px solid #86efac;
+    padding: 12px 28px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 23px;
+    color: #6d28d9;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style: none;
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    background: #f5f3ff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    border-left: 5px solid #8b5cf6;
+}
+
+li {
+    padding: 11px 5px;
+    border-bottom: 1px solid #e0e7ff;
+    font-size: 17px;
+    color: #263b75;
+    font-weight: 500;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+li::before {
+    content: "✓";
+    color: #16a34a;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+main > p:not(.status) {
+    color: #475569;
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 25px 0;
+}
+
+footer {
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 2px solid #e0e7ff;
+    color: #6d28d9;
+    font-weight: 600;
+    line-height: 1.8;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    main {
+        padding: 28px 18px;
+    }
+
+    h1 {
+        font-size: 36px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    ul {
+        padding: 18px;
+    }
+
+    li {
+        font-size: 15px;
+    }
+}
